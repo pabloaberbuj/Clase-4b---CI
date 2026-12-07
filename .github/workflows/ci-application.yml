@@ -28,7 +28,7 @@ jobs:
 
     - name: Run Static Types Analysis
       run: |
-        mypy
+        mypy .
 
     - name: Run Linter
       run: |
